@@ -17,4 +17,4 @@ Laravel Tutorial 9-3 データベース操作
 ```bash
 ./vendor/bin/sail up -d
 ```
-http://localhost/product へアクセス
+http://localhost/products へアクセス
